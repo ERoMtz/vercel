@@ -1,0 +1,85 @@
+:root {
+    /* Blue gradient palette */
+    --color-primary: #1e3a8a; /* indigo blue */
+    --color-primary-dark: #0f2a6b;
+    --color-secondary: #60a5fa; /* light blue */
+    --color-background: linear-gradient(180deg, #e6f0ff 0%, #f8fbff 100%);
+    --color-surface: #ffffff; /* cards */
+    --color-text: #0f1724; /* dark text on light background */
+    --color-muted: #64748b;
+    --color-accent: #3b82f6; /* vivid blue */
+    --color-danger: #ef4444;
+}
+
+.bg-brand {
+    background-color: var(--color-primary);
+}
+
+.bg-soft {
+    background-color: linear-gradient(180deg, rgba(11,18,32,1) 0%, rgba(15,23,36,1) 100%);
+}
+
+.bg-surface {
+    background-color: var(--color-surface);
+}
+
+.text-brand {
+    color: var(--color-accent);
+}
+
+.text-muted-2 {
+    color: var(--color-muted);
+}
+
+.link-brand {
+    color: var(--color-primary);
+    text-decoration: none;
+}
+
+.link-brand:hover {
+    color: var(--color-primary-dark);
+    text-decoration: underline;
+}
+
+.btn-brand {
+    color: #fff;
+    background-color: var(--color-primary);
+    border-color: var(--color-primary);
+}
+
+.btn-brand:hover,
+.btn-brand:focus {
+    color: #fff;
+    background-color: var(--color-primary-dark);
+    border-color: var(--color-primary-dark);
+}
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(1200px 600px at 10% 10%, rgba(15,118,110,0.12), transparent 10%),
+                radial-gradient(900px 400px at 90% 90%, rgba(255,107,107,0.06), transparent 10%),
+                var(--color-background);
+    color: var(--color-text);
+}
+
+.login-card {
+    border-radius: 1.2rem;
+    background: linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));
+    border: 1px solid rgba(255,255,255,0.04);
+    padding: 1.5rem;
+}
+
+.login-logo {
+    width: 64px;
+    height: 64px;
+    font-size: 1.1rem;
+    border-radius: 12px;
+    background: linear-gradient(135deg, var(--color-primary), var(--color-secondary));
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--color-surface);
+}
